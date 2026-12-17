@@ -1,2 +1,0 @@
-# KON-e
-érythème 
